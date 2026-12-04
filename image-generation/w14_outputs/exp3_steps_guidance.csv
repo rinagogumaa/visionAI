@@ -1,0 +1,10 @@
+﻿실험,값,시간_초,CLIPScore
+steps,5.0,0.34,30.18
+steps,10.0,0.53,24.48
+steps,25.0,1.18,25.02
+steps,50.0,2.29,24.06
+guidance,1.0,,28.42
+guidance,4.0,,26.73
+guidance,7.5,,23.88
+guidance,12.0,,25.27
+guidance,20.0,,26.34
